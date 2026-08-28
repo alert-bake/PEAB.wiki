@@ -39,3 +39,4 @@ Promethium gear can be photonized using the **Photonizator**.
 
 - [[Photonization]]
 - [[Photonizator]]
+- [[Promethium Gear]]
