@@ -21,22 +21,20 @@ Promethium is currently used to create:
 
 | Type | Text |
 |:---|---|
-| Tooltip | TBA |
-| Loretip | TBA |
-| Joketip | TBA |
+| Tooltip | "`Material`" |
+| Loretip | "`A gift to you.`" |
+| Joketip | "`Sipping on Promethium(azine)ium`" |
 
 ### Developer Information
 
 | Property | Value |
 |:---|---|
-| Item ID | PEAB:Promethium_ingot |
+| Item ID | `PEAB:Promethium_ingot` |
 | Stack Size | 64 |
 
 ## Promethium Gear
 
-Promethium can be used to craft a full set of gear and tools.
-
-*Detailed information will be added later.*
+Promethium can be used to craft a full set of gear and tools. [[Promethium Gear]]
 
 ## Photonized Promethium
 
