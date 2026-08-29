@@ -29,8 +29,8 @@ Promethium is currently used to create:
 
 | Property | Value |
 |:---|---|
-| Item ID | `PEAB:Promethium_ingot` |
-| Stack Size | 64 |
+| Item ID | `peab:promethium_ingot` |
+| Stack Size | `64` |
 
 ## Promethium Gear
 
