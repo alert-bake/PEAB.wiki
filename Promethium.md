@@ -20,10 +20,17 @@ Promethium is currently used to create:
 ## In-game Item Info
 
 | Type | Text |
-|---|---|
+|:---|---|
 | Tooltip | TBA |
 | Loretip | TBA |
 | Joketip | TBA |
+
+### Developer Information
+
+| Property | Value |
+|:---|---|
+| Item ID | PEAB:Promethium_ingot |
+| Stack Size | 64 |
 
 ## Promethium Gear
 
